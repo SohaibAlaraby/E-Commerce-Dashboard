@@ -104,9 +104,9 @@ export function InputForm() {
     //for birth day input field
     const today = new Date().toLocaleDateString("en-CA")
   return (
-    <form className="w-full bg-yellow-50 p-4 md:p-8 border shadow rounded-2xl  max-w-sm md:max-w-md lg:max-w-lg xl:max-w-xl 2xl:max-w-2xl">
-      <header className="mb-8">
-          <h2 className="font-semibold text-xl md:text-2xl">Add Customer</h2>
+    <form className="w-full bg-white p-4 md:p-8 border shadow rounded-2xl  max-w-xl md:max-w-2xl mx-2 my-5">
+      <header>
+          <h2 className="font-semibold text-xl md:text-2xl mb-8">Add Customer</h2>
       </header>
       <FieldGroup>
         <div className="grid grid-cols-2 gap-4">
@@ -295,7 +295,7 @@ export function InputForm() {
           type="text" 
           placeholder="123 Main St" />
         </Field>
-        <Field orientation="horizontal">
+        <Field orientation="horizontal" className="flex justify-end pt-5">
           <Link href={'/customers'}>
             <Button type="button" variant="outline" onClick={()=>{}}>
               Cancel

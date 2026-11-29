@@ -1,20 +1,4 @@
-
-// Path: app/customers/loading.tsx
-
-// A single gray block whose shade fades in and out while loading
-export function Skeleton({
-  className = '',
-  rounded = 'rounded-lg',
-}: {
-  className?: string
-  rounded?: string
-}) {
-  return (
-    <div
-      className={`animate-pulse bg-slate-200 motion-reduce:animate-none ${rounded} ${className}`}
-    />
-  )
-}
+import {Skeleton} from "@/components/common-components/skeleton"
 
 export default function CustomersLoading() {
   return (
