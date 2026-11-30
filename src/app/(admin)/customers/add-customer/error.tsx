@@ -5,7 +5,7 @@ import {type ErrorPageProps, type ReasonType} from "@/components/common-componen
 import CustomeError from "@/components/common-components/error"; 
 import {REASONS} from "../error";
 
-const Title = "Couldn't Add Customer";
+const Title = "Couldn't add customer";
 const PARAGRAPH = "Something went wrong while Adding customer";
 
 

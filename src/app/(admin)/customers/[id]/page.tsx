@@ -12,12 +12,12 @@ interface PageProps {
 export default async function CustomerPage({params}:PageProps){
     const { id: customerId } = await params;
     const customer = await getCustomerById(customerId);
-
+    await new Promise((resolve)=>{setTimeout(resolve,5000)})
     if(!customer) {
         notFound();
     }
 
-    console.log(customer);
+    // console.log(customer);
     return (
         <>
             <CustomerProfile customer={customer} />
