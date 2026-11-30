@@ -58,7 +58,7 @@ export default async function customersPage(){
     // const data = await getData();
     const data = await prepareCustomersData();
     return(
-        <div className="flex flex-col gap-10 container mx-auto p-10">
+        <div className="w-full flex flex-col gap-10 max-w-[1920px] mx-auto p-4 md:p-8">
             <header className="flex justify-between flex-wrap gap-3">
                 <h2 className="text-3xl font-bold">Customers</h2>
                 <div className="flex flex-row-reverse gap-1">

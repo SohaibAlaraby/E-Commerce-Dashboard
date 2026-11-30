@@ -138,7 +138,7 @@ interface InfoRowProps {
 function InfoRow({ icon, label, value, copyable = false, children }: InfoRowProps) {
   return (
     <div className="flex items-center gap-1 py-3.5">
-      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-blue-700">
         {icon}
       </div>
       <div className="min-w-0 flex-1">
@@ -164,7 +164,7 @@ function Card({ title, icon, children, className = "" }: CardProps) {
   return (
     <section className={`rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 ${className}`}>
       <div className="mb-2 flex items-center gap-2.5">
-        <span className="text-indigo-600">{icon}</span>
+        <span className="text-blue-600">{icon}</span>
         <h2 className="text-base font-bold text-slate-900">{title}</h2>
       </div>
       {children}
@@ -212,18 +212,18 @@ function AddressCard({ address, index }: AddressCardProps) {
     <div
       className={`rounded-xl p-4 transition ${
         isDefault
-          ? "bg-indigo-50/60 ring-2 ring-indigo-500"
+          ? "bg-blue-50/60 ring-2 ring-blue-700"
           : "bg-slate-50 ring-1 ring-slate-200 hover:ring-slate-300"
       }`}
     >
       {/* Title row + "Default" badge */}
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-center gap-2">
-          <FiMapPin size={20} className={`${isDefault ? "text-indigo-600" : "text-slate-400"}`} />
+          <FiMapPin size={20} className={`${isDefault ? "text-blue-700" : "text-slate-400"}`} />
           <h3 className="text-sm font-bold text-slate-900">{title}</h3>
         </div>
         {isDefault && (
-          <Badge className="bg-indigo-600 text-white ring-indigo-600">
+          <Badge className="bg-blue-700 text-white ring-indigo-600">
             <FaRegStar size={15} />
             Default address
           </Badge>
@@ -274,18 +274,18 @@ export default function CustomerProfile({ customer }: CustomerProfileProps) {
   );
 
   return (
-    <div dir="ltr" className="min-h-screen bg-slate-100 px-4 py-8 font-sans text-slate-900 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-5xl space-y-6">
+    <div dir="ltr" className="min-h-screen bg-slate-100 font-sans text-slate-900 p-4 md:p-8">
+      <div className="mx-auto max-w-[1920px] space-y-6">
         {/* ---------- Header: cover, avatar, name, badges ---------- */}
         <header className="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200">
           {/* Gradient cover */}
-          <div className="h-32 bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-500 sm:h-40" />
+          <div className="h-32 bg-linear-to-r from-blue-900 to-blue-600 sm:h-40" />
           <div className="px-6 pb-6 sm:px-8">
             {/* Negative margin pulls the avatar up over the cover */}
             <div className="-mt-14 flex flex-col items-center gap-4 sm:-mt-16 sm:flex-row sm:items-end">
               {/* Avatar: image, or initials if missing / failed to load */}
               {imgError || !customer.image ? (
-                <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-2xl bg-indigo-100 text-3xl font-bold text-indigo-700 shadow-lg ring-4 ring-white sm:h-32 sm:w-32">
+                <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-2xl bg-indigo-100 text-3xl font-bold text-blue-800 shadow-lg ring-4 ring-white sm:h-32 sm:w-32">
                   {initials || <FaRegUser className="h-12 w-12" />}
                 </div>
               ) : (
@@ -307,7 +307,7 @@ export default function CustomerProfile({ customer }: CustomerProfileProps) {
 
               {/* Role and status badges */}
               <div className="flex flex-wrap items-center justify-center gap-2 sm:pb-2">
-                <Badge className="bg-indigo-50 text-indigo-700 ring-indigo-600/20">
+                <Badge className="bg-indigo-50 text-blue-800 ring-indigo-600/20">
                   <LuShieldCheck size={15} />
                   {capitalize(customer.role)}
                 </Badge>
