@@ -627,24 +627,3 @@ export async function getAverageLTV(): Promise<number> {
   return Math.round((totalRevenue / customersWhoMadeOrderCount) * 100) / 100;
 }
 
-export type CustomerKpis = {
-  totalCustomersCount:number;
-  newCustomersThisMonth: number;
-  newCustomersLastMonth: number;
-  activeCustomers: number;
-  averageLTV: number;
-};
-
-// كل الأرقام مرة واحدة (مناسبة لصفحة الـ dashboard)
-export async function getCustomersKpis(): Promise<CustomerKpis> {
-  const [totalCustomersCount,newCustomersThisMonth, newCustomersLastMonth, activeCustomers, averageLTV] =
-    await Promise.all([
-      getCustomersCount(),
-      getNewCustomersThisMonth(),
-      getNewCustomersLastMonth(),
-      getActiveCustomersCountWithnLastSixMonths(),
-      getAverageLTV(),
-    ]);
-
-  return { totalCustomersCount, newCustomersThisMonth, newCustomersLastMonth, activeCustomers, averageLTV };
-}

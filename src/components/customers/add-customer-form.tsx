@@ -1,14 +1,17 @@
-'use client'
-import { Button } from "@/components/ui/button"
-import Link from "next/link"
-import { useMemo, useState } from "react"
+'use client';
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { useActionState, useEffect,useMemo, useState } from "react";
+// import { createCustomerAction, type AddCustomerState } from "@/utils/supabase/services/customers-actions"; 
+
 import {
   Field,
-  FieldDescription,
   FieldGroup,
   FieldLabel,
-} from "@/components/ui/field"
-import { Input } from "@/components/ui/input"
+} from "@/components/ui/field";
+
+import { Input } from "@/components/ui/input";
+
 import {
   Select,
   SelectContent,
@@ -16,7 +19,7 @@ import {
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select"
+} from "@/components/ui/select";
 
 //combobox for long lists (fast and searchable)
 import {
@@ -34,6 +37,7 @@ import { FaArrowLeft } from "react-icons/fa";
 const genders = [
   { label: "Male", value: "male" },
   { label: "Female", value: "female" },
+  { label: "Prefer Not to Tell", value: "unspecified"}
 ]
 /*
  
