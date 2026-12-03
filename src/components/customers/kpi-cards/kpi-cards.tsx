@@ -1,6 +1,6 @@
 import KpiCard from './kpi-card';
 
-import {getCustomersKpis, type CustomerKpis } from "@/utils/supabase/services/customers.service"
+import {getCustomersKpis, type CustomerKpis } from "@/utils/supabase/services/customers-actions";
 //icons
 import { FiUsers } from "react-icons/fi";
 import { FiUserPlus } from "react-icons/fi";
